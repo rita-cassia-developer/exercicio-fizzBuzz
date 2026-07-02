@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #74d4f9;
+    background: linear-gradient(90deg, rgb(195, 232, 247) 0%, rgb(150, 224, 241) 23%, rgba(105, 204, 240, 1) 50%, rgba(151, 205, 232, 1) 74%, rgba(165, 237, 250, 1) 100%);
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 80px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.container h1,
+.container p {
+    line-height: 1.6;
+    padding: 10px;
+}
